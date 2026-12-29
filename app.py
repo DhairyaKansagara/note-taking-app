@@ -5,7 +5,7 @@ from bson.objectid import ObjectId
 import hashlib
 
 # Connect to MongoDB
-client = MongoClient("mongodb+srv://Notesdb:yPr18ws3Vd5S8Yh5@cluster0.cvafqb8.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
+client = MongoClient("your mongoDB cluster URL")
 db = client["notes_db"]
 users_collection = db["users"]
 notes_collection = db["notes"]
